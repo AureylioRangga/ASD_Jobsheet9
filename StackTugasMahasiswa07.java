@@ -76,6 +76,7 @@ public class StackTugasMahasiswa07 {
         System.out.println("");
     }
 
+    // Konversi nilai Tugas ke biner (Percobaan 2)
     public String konversiDesimalKeBiner(int nilai) {
         StackKonversi07 stack = new StackKonversi07();
         while (nilai > 0) {
